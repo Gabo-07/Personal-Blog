@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="post-list">
+    {% for post in posts %}
+    <article class="post-card">
+        <h2><a href="/post/{{ post.slug }}">{{ post.title }}</a></h2>
+        <span class="post-date">{{ post.date }}</span>
+    </article>
+    {% else %}
+    <p>No hay artículos publicados todavía.</p>
+    {% endfor %}
+</div>
+{% endblock %}

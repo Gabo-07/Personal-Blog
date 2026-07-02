@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<article class="single-post">
+    <header class="post-header">
+        <h1>{{ post.title }}</h1>
+        <span class="post-date">{{ post.date }}</span>
+    </header>
+
+    <div class="post-body">
+        <!-- El filtro 'safe' permite que se renderice el HTML de Markdown -->
+         {{post.content | safe}}
+    </div>
+</article>
+{% endblock %}
+
